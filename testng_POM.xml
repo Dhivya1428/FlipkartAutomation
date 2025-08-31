@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="3" name="Test_POM">
+    <classes>
+    
+      <class name="FlipkartTest.BaseTest"/>
+      <class name="FlipkartTest.BrowserTest"/>
+      <class name="FlipkartTest.Login_Adb_Test"/>
+      <class name="FlipkartTest.ProductSearchTest"/>
+      <class name="FlipkartTest.ProductDetailPageTest"/>
+      <class name="FlipkartTest.PlaceOrder_DataDrivenTest"/>
+      <class name="FlipkartTest.LogoutTest"/>
+    </classes>
+  </test>
+</suite>

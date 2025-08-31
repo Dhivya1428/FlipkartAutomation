@@ -1,0 +1,1 @@
+{"uuid":"448d0732-2c15-4f4c-9814-9fd57ef3882f","name":"Suite","children":["5b09b71f-c09b-4f6d-8140-9a9833a75fe5"],"befores":[{"name":"launchBrowser","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1756196157649,"stop":1756196160276}],"afters":[],"start":1756196157633,"stop":1756196240595}
